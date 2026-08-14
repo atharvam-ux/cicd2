@@ -314,3 +314,5 @@ You can also just register a brand-new account from the app's Register page.
 
 All routes except `/api/auth/register` and `/api/auth/login` require an
 `Authorization: Bearer <token>` header.
+#   c i c d 2  
+ 
